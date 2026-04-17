@@ -1,0 +1,16 @@
+## .NET / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+appsettings.Development.json
+
+## IDE
+.idea/
+.vscode/
+
+## Logs
+*.log
+logs/
